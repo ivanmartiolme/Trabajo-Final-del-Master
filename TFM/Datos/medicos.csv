@@ -1,0 +1,43 @@
+id_medico,nombre,id_especialidad,hospital,activo
+1,Guiomar Morillo Rueda,1,Hospital La Paz,True
+2,Alonso Hurtado Guillen,1,Hospital La Paz,True
+3,Cristian Navarrete Calderón,1,Hospital Ramón y Cajal,True
+4,Luis Gámez Jerez,1,Hospital Gregorio Marañón,True
+5,Juan Pablo Hernandez,1,Hospital Gregorio Marañón,True
+6,Calixto Capdevila Cobo,1,Hospital Gregorio Marañón,True
+7,Ana Sofía Andrade Iriarte,1,Hospital La Paz,True
+8,Manuel Marcos Valderrama Tolosa,1,Hospital La Paz,True
+9,Vidal Clavero Sevillano,2,Hospital Clínico San Carlos,True
+10,Tadeo Barberá Ramis,2,Hospital La Paz,True
+11,Juanita del Cabo,2,Hospital La Paz,True
+12,Evelia Saldaña,2,Hospital La Paz,True
+13,Elba Arcos Uriarte,2,Hospital Gregorio Marañón,True
+14,Candelaria Sanz-Viana,3,Hospital Gregorio Marañón,True
+15,Ascensión Torrent-Verdugo,3,Hospital La Paz,True
+16,Elena Arellano Palau,3,Hospital Gregorio Marañón,True
+17,Cintia Redondo Segovia,3,Hospital Clínico San Carlos,True
+18,Violeta de Cuevas,4,Hospital Gregorio Marañón,True
+19,Ibán Borrell,4,Hospital Clínico San Carlos,True
+20,Rosalina Maxi Zabaleta Armas,4,Hospital Ramón y Cajal,True
+21,Ernesto Arcos Aparicio,4,Hospital La Paz,True
+22,Anastasia Amorós Redondo,4,Hospital Gregorio Marañón,True
+23,César Marcial Calderón Izquierdo,4,Hospital Clínico San Carlos,True
+24,Amparo Chico,4,Hospital Ramón y Cajal,True
+25,Isabel del Cerdán,5,Hospital Ramón y Cajal,True
+26,Gisela Ortega Asensio,5,Hospital Gregorio Marañón,True
+27,Violeta Nazaret Teruel Águila,5,Hospital Gregorio Marañón,True
+28,Severiano Rosa Frutos,6,Hospital Ramón y Cajal,True
+29,Raimundo Ribas Manzanares,6,Hospital La Paz,True
+30,Cleto Sans-Aznar,6,Hospital La Paz,True
+31,Bernardo Sala Reig,6,Hospital Clínico San Carlos,True
+32,Gisela Cervantes-Lorenzo,6,Hospital La Paz,True
+33,Íñigo Pablo-Montalbán,6,Hospital Ramón y Cajal,True
+34,Mirta Maribel Alemán Roda,7,Hospital Ramón y Cajal,True
+35,Brígida Pintor Crespi,7,Hospital Ramón y Cajal,True
+36,Maxi Guadalupe Barberá Pla,7,Hospital La Paz,True
+37,Basilio Hervia Canet,7,Hospital Clínico San Carlos,True
+38,Hernando Felix Arias Ferrández,7,Hospital La Paz,True
+39,Víctor Benigno Egea Rocha,8,Hospital Clínico San Carlos,True
+40,Eladio Ropero Leon,8,Hospital La Paz,True
+41,Aroa Figueras Barragán,8,Hospital Ramón y Cajal,True
+42,Flavio de Heras,8,Hospital Ramón y Cajal,True
